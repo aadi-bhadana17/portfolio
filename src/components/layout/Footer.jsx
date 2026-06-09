@@ -1,6 +1,5 @@
 import React from 'react';
-import { portfolioData } from '../../../data/portfolioData';
-
+import { portfolioData } from "../../data/portfolioData";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
@@ -14,6 +13,7 @@ const Footer = () => {
         <div className="footer-links">
           <a href={portfolioData.github} target="_blank" rel="noopener noreferrer" className="footer-link">GitHub</a>
           <a href={portfolioData.linkedin} target="_blank" rel="noopener noreferrer" className="footer-link">LinkedIn</a>
+          <a href={portfolioData.leetcode} target="_blank" rel="noopener noreferrer" className="footer-link">LeetCode</a>
           <a href={`mailto:${portfolioData.email}`} className="footer-link">Email</a>
         </div>
       </div>

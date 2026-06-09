@@ -14,7 +14,7 @@ const ResumeSection = () => {
           </p>
           <div className="resume-cta">
             {/* Using a placeholder link for the resume download */}
-            <Button href="/resume.pdf" variant="primary">
+            <Button href={`${import.meta.env.BASE_URL}resume.pdf`} variant="primary">
               Download Resume
             </Button>
           </div>
